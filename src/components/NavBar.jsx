@@ -4,12 +4,12 @@ const NavBar = () => {
     <div className='flex flex-row justify-between px-32 bg-[rgb(20,19,19)] '>
       <div className='bitcount text-2xl pt-1.5 text-amber-50'>LUXEGLOW SALON</div>
       <div className='flex flex-row gap-8 pt-1.5 text-amber-50'>
-        <div className='hover:underline hover:-translate-y-0.5 underline-offset-4 duration-200 hover:text-amber-100'>Home</div>
-        <div className='hover:underline hover:-translate-y-0.5 underline-offset-4 duration-200 hover:text-amber-100'>Services</div>
-        <div className='hover:underline hover:-translate-y-0.5 underline-offset-4 duration-200 hover:text-amber-100'>Stylists</div>
-        <div className='hover:underline hover:-translate-y-0.5 underline-offset-4 duration-200 hover:text-amber-100'>Gallery</div>
-        <div className='hover:underline hover:-translate-y-0.5 underline-offset-4 duration-200 hover:text-amber-100'>Pricing</div>
-        <div className='hover:underline hover:-translate-y-0.5 underline-offset-4 duration-200 hover:text-amber-100'>Contact</div>
+        <div className='hover:underline hover:-translate-y-0.5 underline-offset-8 duration-200 hover:text-amber-100'>Home</div>
+        <div className='hover:underline hover:-translate-y-0.5 underline-offset-8 duration-200 hover:text-amber-100'>Services</div>
+        <div className='hover:underline hover:-translate-y-0.5 underline-offset-8 duration-200 hover:text-amber-100'>Stylists</div>
+        <div className='hover:underline hover:-translate-y-0.5 underline-offset-8 duration-200 hover:text-amber-100'>Gallery</div>
+        <div className='hover:underline hover:-translate-y-0.5 underline-offset-8 duration-200 hover:text-amber-100'>Pricing</div>
+        <div className='hover:underline hover:-translate-y-0.5 underline-offset-8 duration-200 hover:text-amber-100'>Contact</div>
       </div>
      <div className="flex flex-row gap-4 pt-2 text-amber-50">
         <div className="pt-0.5">
