@@ -1,3 +1,8 @@
+import Card from "../components/Card.jsx"
+import hair from "../assets/img-3.png"
+import skin from "../assets/img-1.png"
+import spa from "../assets/img-2.png"
+
 const Landing = () => {
   return (
     <>
@@ -27,9 +32,14 @@ const Landing = () => {
         </div>
       </div>
       <div className="min-h-screen bg-cover bg-center bg-[rgb(20,19,19)] ">
-        <div className='playfair text-white text-3xl items-center justify-center text-center'>Bespoke services</div>
-        <div className='text-white text-xl items-center justify-center text-center'>Tailored treatments designed for the modern individual, blending traditional 
+        <div className='playfair text-white text-[40px] items-center justify-center text-center'>Bespoke services</div>
+        <div className="text-center text-gray-400 text-base mt-2">Tailored treatments designed for the modern individual, blending traditional 
         <br/>techniques with cutting-edge luxury</div>
+        <div className='flex flex-row justify-center items-center mr-[70px] ml-[70px] mt-[75px]'>
+          <Card title="Master HairCraft"  text="Precision cutting and editorial styling curated by our lead artisans to relect you unique persona." img={hair} label="HAIR"/>
+          <Card title="Luminous Facials"  text="Advance skincare therapies utilizing rare ingredients and regenerative technologies for eternal radiance." img={skin} label="SKIN"/>
+          <Card title="Total Scantuary"  text="Holistic body rituals esigned to dissolve stress and restore equilibrium in your private treatment suites." img={spa} label="SPA"/>
+        </div>
       </div>
     </>
   )
