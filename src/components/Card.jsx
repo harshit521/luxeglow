@@ -2,8 +2,8 @@ import {RiArrowRightLine} from "@remixicon/react"
 const Card = ({title, text, img, label}) => {
   return (
     <>
-    <div className='relative  transition-all duration-500 ease-in-out hover:-translate-y-2 hover:shadow-2xl'>
-        <div className='group border border-gray-100 m-5 rounded-2xl text-gray-400 text-[17px]backdrop-blur-md bg-gray-50/10'>
+    <div className=' relative  transition-all duration-500 ease-in-out hover:-translate-y-2 hover:shadow-2xl'>
+      <div className='group border border-gray-500 m-5 rounded-2xl text-gray-400 text-[17px] backdrop-blur-md bg-gray-50/10'>
         <div className="relative">
           <img src={img} alt='image' height="250px" width="250px" className='m-10 mb-8 rounded-xl grayscale group-hover:grayscale-0 transition-all'></img>
           <div className="absolute inset-0 flex ">
@@ -11,14 +11,14 @@ const Card = ({title, text, img, label}) => {
               {label}
             </h2>
           </div>
-          </div>
-          <h1 className='text-white  text-2xl ml-10 mb-4'>
+        </div>
+          <h1 className='playfair font-medium text-white  text-[25px] ml-10 mb-4'>
             {title}
           </h1>
           <p className='max-w-62.5 ml-10'>
             {text}
           </p>
-          <div className='m-10 flex flex-row gap-1 group-hover:gap-5 transition-all duration-200'>
+          <div className='mt-5 m-10 flex flex-row gap-1 group-hover:gap-5 transition-all duration-200'>
             <p>View Details</p>
             <RiArrowRightLine/>
           </div>
